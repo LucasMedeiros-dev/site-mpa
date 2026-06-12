@@ -11,7 +11,7 @@
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" /></noscript>
-  <link rel="preload" href="media/images/johelcio_marinho_01.jpg" as="image" />
+  <link rel="preload" href="media/images/johelcio_marinho_01.webp" as="image" type="image/webp" />
   <link rel="stylesheet" href="css/global.css" />
 </head>
 <body>
@@ -19,7 +19,10 @@
   <nav class="nav">
     <div class="container nav-inner">
       <a href="index.html" class="nav-logo">
-        <img src="media/images/LogoMPA.png" alt="Marinho Porto Advogados" width="120" height="40" />
+        <picture>
+          <source srcset="media/images/LogoMPA.webp" type="image/webp" />
+          <img src="media/images/LogoMPA.png" alt="Marinho Porto Advogados" width="120" height="40" fetchpriority="high" />
+        </picture>
       </a>
       <ul class="nav-links">
         <li><a href="#sobre">O Escritório</a></li>
@@ -41,7 +44,7 @@
   <section class="hero">
     <div class="hero-video-wrap">
       <video class="hero-video" autoplay muted loop playsinline preload="none">
-        <source src="media/videos/panorama_escritorio.mov" type="video/mp4" />
+        <source src="https://pub-2a2a4d2c91d74f89bd9538e955533649.r2.dev/panorama_escritorio.mov" type="video/mp4" />
       </video>
     </div>
     <div class="hero-overlay"></div>
@@ -103,7 +106,10 @@
     <div class="container">
       <div class="about-grid">
         <div class="about-image-wrap fade-up">
-          <img src="media/images/johelcio_marinho_01.jpg" alt="Johelcio Marinho Porto" width="520" height="640" fetchpriority="high" />
+          <picture>
+            <source srcset="media/images/johelcio_marinho_01.webp" type="image/webp" />
+            <img src="media/images/johelcio_marinho_01.jpg" alt="Johelcio Marinho Porto" width="520" height="640" fetchpriority="high" />
+          </picture>
           <div class="about-image-frame"></div>
           <div class="about-badge">
             <strong>+5</strong>
@@ -374,7 +380,10 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <img src="media/images/LogoMPA.png" alt="Marinho Porto Advogados" loading="lazy" />
+          <picture>
+            <source srcset="media/images/LogoMPA.webp" type="image/webp" />
+            <img src="media/images/LogoMPA.png" alt="Marinho Porto Advogados" loading="lazy" />
+          </picture>
           <p>Advocacia especializada, humanizada e comprometida com a defesa dos seus direitos.</p>
         </div>
         <div>
