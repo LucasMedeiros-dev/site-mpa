@@ -719,6 +719,15 @@ footer ul a:hover { color: var(--gold); }
 .contact-card p { font-size: 0.88rem; color: rgba(255,255,255,0.6); margin-bottom: 32px; line-height: 1.7; }
 .contact-card .btn { width: 100%; justify-content: center; }
 
+/* ── Numbers bar ── */
+.numbers-bar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  text-align: center;
+  align-items: stretch;
+}
+
 /* ── Responsive ── */
 @media (max-width: 960px) {
   .about-grid,
@@ -732,6 +741,8 @@ footer ul a:hover { color: var(--gold); }
 }
 
 @media (max-width: 768px) {
+  .numbers-bar { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+
   .nav-links, .nav-cta { display: none; }
   .nav-toggle { display: flex; }
   .nav-links.open {
