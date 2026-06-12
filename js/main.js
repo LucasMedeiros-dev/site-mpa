@@ -7,15 +7,18 @@ window.addEventListener('scroll', () => {
 /* ── Mobile nav toggle ── */
 const toggle = document.querySelector('.nav-toggle');
 const navLinks = document.querySelector('.nav-links');
+function closeMenu() {
+  navLinks?.classList.remove('open');
+  toggle?.classList.remove('open');
+  document.body.style.overflow = '';
+}
 toggle?.addEventListener('click', () => {
-  navLinks?.classList.toggle('open');
-  document.body.style.overflow = navLinks?.classList.contains('open') ? 'hidden' : '';
+  const isOpen = navLinks?.classList.toggle('open');
+  toggle?.classList.toggle('open', isOpen);
+  document.body.style.overflow = isOpen ? 'hidden' : '';
 });
 navLinks?.querySelectorAll('a').forEach(a => {
-  a.addEventListener('click', () => {
-    navLinks.classList.remove('open');
-    document.body.style.overflow = '';
-  });
+  a.addEventListener('click', closeMenu);
 });
 
 /* ── Fade-up observer ── */
