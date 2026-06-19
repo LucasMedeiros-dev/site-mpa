@@ -27,6 +27,20 @@ const observer = new IntersectionObserver((entries) => {
 }, { threshold: 0.12 });
 document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
 
+/* ── GA4: evento de conversão click_whatsapp ── */
+document.addEventListener('click', (e) => {
+  const link = e.target.closest('a[href]');
+  if (!link) return;
+  const href = link.getAttribute('href') || '';
+  if (/wa\.me|api\.whatsapp\.com/i.test(href) && typeof gtag === 'function') {
+    gtag('event', 'click_whatsapp', {
+      page_location: window.location.href,
+      page_title: document.title,
+      link_url: link.href,
+    });
+  }
+});
+
 /* ── Video start offset (a partir dos 10s) ── */
 const heroVideo = document.querySelector('.hero-video');
 if (heroVideo) {
