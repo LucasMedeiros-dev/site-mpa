@@ -27,16 +27,21 @@ const observer = new IntersectionObserver((entries) => {
 }, { threshold: 0.12 });
 document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
 
-/* ── GA4: evento de conversão click_whatsapp ── */
+/* ── Tracking de clique no WhatsApp (GA4 + conversão Google Ads) ── */
 document.addEventListener('click', (e) => {
   const link = e.target.closest('a[href]');
   if (!link) return;
   const href = link.getAttribute('href') || '';
   if (/wa\.me|api\.whatsapp\.com/i.test(href) && typeof gtag === 'function') {
+    /* Evento GA4 */
     gtag('event', 'click_whatsapp', {
       page_location: window.location.href,
       page_title: document.title,
       link_url: link.href,
+    });
+    /* Conversão Google Ads */
+    gtag('event', 'conversion', {
+      send_to: 'AW-18232674384/3GjhCOaQ98YcENCQgvZD',
     });
   }
 });
