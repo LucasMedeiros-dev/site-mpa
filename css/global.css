@@ -350,6 +350,7 @@ img { max-width: 100%; display: block; }
   line-height: 1;
 }
 .about-badge span { font-size: 12px; letter-spacing: 1px; opacity: 0.7; }
+.about-solo { max-width: 820px; margin: 0 auto; }
 .about-text h2 {
   font-size: clamp(1.8rem, 3vw, 2.6rem);
   color: var(--navy);
@@ -375,6 +376,12 @@ img { max-width: 100%; display: block; }
   color: var(--navy);
 }
 .cred-item span { font-size: 12px; color: var(--gray-mid); letter-spacing: 0.5px; }
+
+/* ── Associados ── */
+.associates-strip { background: var(--white); }
+.associates-strip .section-header h2 { color: var(--navy); }
+.associate-grid .about-image-frame { right: auto; left: -20px; }
+.associate-grid .about-badge { left: auto; right: -28px; border-left: none; border-right: 3px solid var(--gold); }
 
 /* ── Areas grid ── */
 .areas-section {
@@ -549,7 +556,7 @@ footer {
 }
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
   gap: 60px;
   margin-bottom: 48px;
 }
@@ -750,6 +757,8 @@ footer ul a:hover { color: var(--gold); }
   .about-image-wrap img { height: 420px; }
   .about-badge { left: 0; }
   .about-image-frame { display: none; }
+  .associate-grid .about-image-wrap { order: -1; }
+  .associate-grid .about-badge { right: 0; }
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
   .area-sidebar { position: static; }
 }
