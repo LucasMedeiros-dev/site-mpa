@@ -749,6 +749,68 @@ footer ul a:hover { color: var(--gold); }
   align-items: stretch;
 }
 
+/* ── Perguntas frequentes (FAQ) ── */
+.faq { margin-top: 64px; padding-top: 56px; border-top: 1px solid var(--gray-light); scroll-margin-top: 100px; }
+.faq h2 { margin-bottom: 16px; }
+.faq-intro { color: #555; margin-bottom: 32px; }
+.faq-item { border-bottom: 1px solid var(--gray-light); }
+.faq-item:first-of-type { border-top: 1px solid var(--gray-light); }
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 22px 0;
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--navy);
+  transition: color 0.2s;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: '+';
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid var(--gold);
+  color: var(--gold-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1;
+  transition: transform 0.25s, background 0.25s, color 0.25s;
+}
+.faq-item summary:hover { color: var(--gold-dark); }
+.faq-item summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+.faq-item[open] summary::after { content: '−'; background: var(--gold); color: var(--navy); }
+.faq-answer { padding: 0 48px 24px 0; }
+.faq-answer p { font-size: 0.95rem; line-height: 1.75; color: #3a3a4a; }
+.faq-cta {
+  margin-top: 40px;
+  padding: 32px;
+  background: var(--off-white);
+  border-radius: var(--radius-lg);
+  border-left: 3px solid var(--gold);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.faq-cta p { margin: 0; font-weight: 500; color: var(--navy); flex: 1 1 260px; }
+.faq-cta .btn { white-space: normal; text-align: center; justify-content: center; }
+.area-content, .area-sidebar { min-width: 0; }
+@media (max-width: 768px) {
+  .faq-answer { padding-right: 0; }
+  .faq-cta { padding: 24px; }
+  .faq-cta .btn { width: 100%; }
+}
+
 /* ── Responsive ── */
 @media (max-width: 960px) {
   .about-grid,
@@ -765,6 +827,8 @@ footer ul a:hover { color: var(--gold); }
 
 @media (max-width: 768px) {
   .numbers-bar { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .numbers-bar > div { min-width: 0; }
+  .numbers-bar strong { font-size: 1.9rem !important; min-height: 4rem !important; }
 
   .nav-links, .nav-cta { display: none; }
   .nav-toggle { display: flex; }
