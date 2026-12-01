@@ -3,6 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Google Consent Mode v2: tudo negado até o visitante aceitar os cookies -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' });
+    try { if (localStorage.getItem('mpa_cookie_consent') === 'granted') { gtag('consent', 'update', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' }); } } catch (e) {}
+  </script>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-QRHTTDZZZ9"></script>
   <script>
@@ -287,7 +294,7 @@
         <a href="../index.html" style="display: flex; align-items: center; gap: 12px;">
           <img src="../media/images/LogoMPA.png" alt="Marinho Porto Advogados" style="height: 40px;" />
         </a>
-        <span>© 2026 Marinho Porto Advogados. | <a href="https://www.lucas-medeiros.com/" target="_blank" style="color: var(--gold); text-decoration: none;">Desenvolvido por LM</a></span>
+        <span>© 2026 Marinho Porto Advogados. | <a href="../politica-de-privacidade.html" style="color: var(--gold); text-decoration: none;">Política de Privacidade</a> | <a href="https://www.lucas-medeiros.com/" target="_blank" style="color: var(--gold); text-decoration: none;">Desenvolvido por LM</a></span>
       </div>
     </div>
   </footer>
