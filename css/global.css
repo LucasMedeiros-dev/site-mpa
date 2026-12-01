@@ -1023,6 +1023,16 @@ body.has-cookie-bar .whatsapp-fab { bottom: calc(var(--cookie-bar-h, 0px) + 16px
   .faq-cta .btn { width: 100%; }
 }
 
+/* Ícones da faixa dourada de destaques */
+.numbers-icon {
+  width: 30px;
+  height: 30px;
+  margin: 0 auto 6px;
+  color: var(--navy);
+  opacity: 0.75;
+  flex-shrink: 0;
+}
+
 /* ── Responsive ── */
 @media (max-width: 960px) {
   .about-grid,
@@ -1038,6 +1048,7 @@ body.has-cookie-bar .whatsapp-fab { bottom: calc(var(--cookie-bar-h, 0px) + 16px
 @media (max-width: 768px) {
   .numbers-bar { grid-template-columns: repeat(2, 1fr); gap: 16px; }
   .numbers-bar > div { min-width: 0; }
+  .numbers-bar { row-gap: 28px; }
   .numbers-bar strong { font-size: 1.9rem !important; min-height: 4rem !important; }
 
   .nav-links, .nav-cta { display: none; }
