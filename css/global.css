@@ -1023,6 +1023,54 @@ body.has-cookie-bar .whatsapp-fab { bottom: calc(var(--cookie-bar-h, 0px) + 16px
   .faq-cta .btn { width: 100%; }
 }
 
+/* ── Localização: cards numerados ── */
+.location-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+.location-intro { color: #666; line-height: 1.8; margin-bottom: 28px; font-size: 0.95rem; }
+.location-cards { display: flex; flex-direction: column; gap: 16px; }
+.location-card {
+  position: relative;
+  padding: 26px 28px 24px;
+  background: var(--white);
+  border: 1px solid var(--gray-light);
+  border-radius: var(--radius-lg);
+  transition: border-color var(--transition), box-shadow var(--transition), transform var(--transition);
+}
+.location-card:hover { border-color: rgba(201,168,76,0.5); box-shadow: 0 12px 32px rgba(10,31,61,0.08); transform: translateY(-2px); }
+.location-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(201,168,76,0.5);
+  color: var(--gold-dark);
+  font-family: var(--font-serif);
+  font-size: 0.9rem;
+  margin-bottom: 14px;
+}
+.location-card h3 { font-size: 1.15rem; color: var(--navy); margin-bottom: 8px; }
+.location-card p { font-size: 0.9rem; line-height: 1.7; color: #555; margin: 0; }
+.location-hours { margin-top: 6px !important; color: var(--gold-dark) !important; font-weight: 500; }
+.location-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--navy);
+}
+.location-link svg { width: 14px; height: 14px; color: var(--gold); transition: transform var(--transition); }
+.location-card:hover .location-link svg { transform: translateX(4px); }
+@media (prefers-reduced-motion: reduce) {
+  .location-card:hover { transform: none; }
+  .location-card:hover .location-link svg { transform: none; }
+}
+@media (max-width: 960px) { .location-grid { grid-template-columns: 1fr; gap: 40px; } }
+
 /* Ícones da faixa dourada de destaques */
 .numbers-icon {
   width: 30px;

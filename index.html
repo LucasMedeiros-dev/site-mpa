@@ -444,25 +444,33 @@
   <!-- LOCALIZAÇÃO -->
   <section style="padding: 0; background: var(--off-white);">
     <div class="container" style="padding: 80px 24px;">
-      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start;">
+      <div class="location-grid">
         <div class="fade-up">
           <span class="section-label">Localização</span>
           <span class="gold-line"></span>
-          <h2 style="font-size: clamp(1.6rem, 2.5vw, 2.2rem); color: var(--navy); margin-bottom: 20px;">Manaíra<br /><em style="color: var(--gold); font-size: 0.85em;">João Pessoa, Paraíba</em></h2>
-          <p style="color: #666; line-height: 1.9; margin-bottom: 12px;">
-            Av. Sen. Ruy Carneiro, 1038, sala 104<br />
-            Manaíra, João Pessoa - PB, 58032-101
-          </p>
-          <p style="color: #666; line-height: 1.9; margin-bottom: 36px;">
-            Atendimento Digital e Presencial. Agende sua consulta pelo WhatsApp ou venha nos visitar pessoalmente.
-          </p>
-          <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-            <a href="https://wa.me/message/7N5EXPH3JXRGJ1" target="_blank" class="btn btn-gold">
-              Agendar Consulta
-            </a>
-            <a href="https://www.google.com/maps/place/Marinho+Porto+Advogados/data=!4m2!3m1!1s0x0:0x751dd781cabf7589?sa=X&ved=1t:2428&ictx=111" target="_blank" class="btn btn-navy">
-              Como Chegar
-            </a>
+          <h2 style="font-size: clamp(1.6rem, 2.5vw, 2.2rem); color: var(--navy); margin-bottom: 12px;">Manaíra<br /><em style="color: var(--gold); font-size: 0.85em;">João Pessoa, Paraíba</em></h2>
+          <p class="location-intro">Atendimento presencial no escritório ou digital pelo WhatsApp. Você escolhe como prefere.</p>
+
+          <div class="location-cards">
+            <div class="location-card">
+              <span class="location-num">01</span>
+              <h3>Escritório em Manaíra</h3>
+              <p>Av. Sen. Ruy Carneiro, 1038, sala 104<br />Manaíra, João Pessoa-PB, 58032-101</p>
+              <p class="location-hours">Seg a Sex, 8h às 18h</p>
+              <a href="https://www.google.com/maps/place/Marinho+Porto+Advogados/data=!4m2!3m1!1s0x0:0x751dd781cabf7589?sa=X&ved=1t:2428&ictx=111" target="_blank" rel="noopener" class="location-link">
+                Ver no mapa
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+              </a>
+            </div>
+            <div class="location-card">
+              <span class="location-num">02</span>
+              <h3>Atendimento digital</h3>
+              <p>Pelo WhatsApp, de onde você estiver, para agendar e acompanhar o seu atendimento.</p>
+              <a href="https://wa.me/message/7N5EXPH3JXRGJ1" target="_blank" rel="noopener" class="location-link">
+                Falar pelo WhatsApp
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+              </a>
+            </div>
           </div>
         </div>
         <div class="fade-up delay-1" style="position: relative; overflow: hidden; border-radius: var(--radius); display: flex; flex-direction: column; gap: 16px;">
