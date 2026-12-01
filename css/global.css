@@ -160,6 +160,7 @@ img { max-width: 100%; display: block; }
   align-items: center;
   justify-content: space-between;
 }
+.footer-logo { height: 56px !important; width: auto; }
 .nav-logo { display: flex; align-items: center; flex-shrink: 0; }
 .nav-logo img { height: 58px; width: auto; transition: height var(--transition); }
 .nav.scrolled .nav-logo img { height: 48px; }
