@@ -561,6 +561,23 @@ img { max-width: 100%; display: block; }
   min-width: 40px;
   line-height: 1;
 }
+.approach-item { align-items: flex-start; }
+.approach-icon {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: rgba(201,168,76,0.12);
+  border: 1px solid rgba(201,168,76,0.35);
+  color: var(--gold-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--transition), color var(--transition), transform var(--transition);
+}
+.approach-icon svg { width: 24px; height: 24px; }
+.approach-item:hover .approach-icon { background: var(--gold); color: var(--navy); transform: scale(1.05); }
+@media (prefers-reduced-motion: reduce) { .approach-item:hover .approach-icon { transform: none; } }
 .approach-body h4 {
   font-size: 1rem;
   font-family: var(--font-sans);
