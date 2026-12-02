@@ -1045,6 +1045,94 @@ body.has-cookie-bar .whatsapp-fab { bottom: calc(var(--cookie-bar-h, 0px) + 16px
   .faq-cta .btn { width: 100%; }
 }
 
+/* ── Atendimento em todo o Brasil (mapa em pontos) ── */
+.brasil-section {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+  padding: clamp(72px, 9vw, 108px) 0;
+  overflow: hidden;
+}
+.brasil-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
+.brasil-map { position: relative; max-width: 440px; width: 100%; margin: 0 auto; }
+.brasil-map > img { width: 100%; height: auto; display: block; }
+.map-pin {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  margin: -8px 0 0 -8px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 0 3px rgba(10,31,61,0.9), 0 0 18px rgba(201,168,76,0.8);
+  z-index: 2;
+}
+.map-pin-pulse {
+  position: absolute;
+  inset: -10px;
+  border-radius: 50%;
+  border: 2px solid var(--gold);
+  opacity: 0;
+  animation: mapPulse 2.4s ease-out infinite;
+}
+@keyframes mapPulse {
+  0% { transform: scale(0.4); opacity: 0.9; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+.map-badge {
+  position: absolute;
+  width: 92px;
+  height: 92px;
+  margin: -150px 0 0 -128px;
+  border-radius: 50%;
+  background: var(--navy);
+  border: 1px solid rgba(201,168,76,0.6);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3;
+}
+.map-badge img { width: 70px; height: auto; }
+.map-badge::after {
+  content: '';
+  position: absolute;
+  left: 76px;
+  top: 82px;
+  width: 1px;
+  height: 52px;
+  background: linear-gradient(var(--gold), transparent);
+  transform: rotate(-38deg);
+  transform-origin: top;
+}
+.map-label {
+  position: absolute;
+  margin: 18px 0 0 -130px;
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--gold-light);
+  background: rgba(10,31,61,0.92);
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(201,168,76,0.3);
+  z-index: 2;
+}
+.brasil-text h2 { font-size: clamp(1.9rem, 3.2vw, 2.8rem); color: var(--white); margin-bottom: 20px; }
+.brasil-text h2 em { color: var(--gold); }
+.brasil-text p { color: rgba(255,255,255,0.72); line-height: 1.85; margin-bottom: 32px; max-width: 460px; }
+@media (prefers-reduced-motion: reduce) { .map-pin-pulse { animation: none; opacity: 0.5; transform: scale(1.2); } }
+@media (max-width: 960px) {
+  .brasil-grid { grid-template-columns: 1fr; gap: 48px; }
+  .brasil-map { max-width: 340px; }
+}
+@media (max-width: 480px) {
+  .brasil-map { max-width: 290px; margin-left: 0; }
+  .map-badge { width: 72px; height: 72px; margin: -118px 0 0 -100px; }
+  .map-badge img { width: 54px; }
+  .map-badge::after { left: 60px; top: 64px; height: 40px; }
+  .map-label { font-size: 10px; margin-left: -112px; }
+}
+
 /* ── Localização: cards numerados ── */
 .location-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
 .location-intro { color: #666; line-height: 1.8; margin-bottom: 28px; font-size: 0.95rem; }
